@@ -1,4 +1,4 @@
-package com.example.aimassist;
+package com.example;
 
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
@@ -14,9 +14,9 @@ import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 import org.lwjgl.glfw.GLFW;
 
-public class AimAssistMod implements ClientModInitializer {
+public class ExampleModClient implements ClientModInitializer {
 
-    private static final double RANGE = 4.5;
+    private static final double RANGE = 3.1;
     private static final float FOV = 120f;
     private static final float ROTATION_SPEED = 2500f; // degrees per second
     private static final boolean TARGET_PLAYERS = true;
@@ -101,4 +101,4 @@ public class AimAssistMod implements ClientModInitializer {
         }
         return best;
     }
-												  }
+}
